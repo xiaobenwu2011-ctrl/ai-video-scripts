@@ -1,0 +1,28 @@
+# 《溪间晨浴》可复制提示词包
+
+## [1] 中文视频提示词（主用）
+清晨薄雾的中国江南山涧，一条清澈溪流自青苔石间淌过。逆光穿过雾层与竹叶，形成柔和的体积光柱，光斑落在水面与湿润的石头上。一位中国古代年轻女子，身着素白交领长裙与广袖薄纱外衫，半身浸在溪水中，衣袖与裙摆漂浮在水面。她低垂着头，乌黑长发自然披散，发梢沾着水珠。镜头自远景极缓慢地向前推进，她抬起手轻轻撩起一捧溪水，水珠在逆光中散成细碎的光点，几片落花随涟漪漂过。她极缓地侧过头，露出被晨光勾出轮廓的温柔侧脸，目光落向水面之外，神情安静含蓄。空气湿凉，雾气流动，远处有鸟鸣与溪水声。电影级真实摄影，东方古典美学，自然光影，真实皮肤质感与湿润布料，浅景深，柔和胶片颗粒，4K 超高清，画面干净无字幕。
+
+## [2] 英文视频提示词（备用）
+Cinematic live-action shot, ancient China, dawn mist over a mountain stream in Jiangnan. Backlight through fog and bamboo leaves creates soft volumetric light beams on the water and wet mossy stones. A young Chinese woman in a plain white cross-collar hanfu with flowing wide sleeves wades in the clear creek, water reaching her waist, translucent gauze outer robe drifting on the surface. Long black hair falls loosely, wet ends near the water. The camera pushes in very slowly from a wide establishing shot. She lifts both hands and scoops the stream; droplets scatter into backlight, a few petals drift past on the ripples. She slowly turns her head, revealing a gentle profile rimmed by morning light, eyes lowered, serene and restrained expression. Humid air, drifting fog, distant birds and soft water sound. Photorealistic, cinematic, natural light, real skin texture, wet fabric, shallow depth of field, subtle film grain, 4K, no text, no subtitles.
+
+## [3] 负面提示词（中文）
+卡通, 动漫, 3D渲染感, 插画风, 塑料皮肤, 蜡像脸, 磨皮过重, 过度美颜, 五官变形, 面部不对称, 眼神呆滞, 夸张表情, 笑, 多余手指, 手指粘连, 手部畸形, 多手臂, 肢体扭曲, 关节反折, 身体比例失真, 衣物穿模, 发丝粘连成块, 水面穿模, 水花穿模, 现代物品, 塑料瓶, 眼镜, 拉链, 文字, 字幕, 水印, logo, 拼贴, 低分辨率, 模糊, 噪点, 严重压缩感, 过曝, 欠曝, 高对比滤镜, 浓重LUT, 饱和度过高, 慢动作卡顿, 帧间抖动, 画面闪烁, 人脸闪现, 肢体拉伸, 镜头畸变, 鱼眼, 过广角
+
+## [4] 负面提示词（英文）
+cartoon, anime, 3d render, illustration, plastic skin, wax figure, over-smoothed skin, deformed face, asymmetrical face, distorted hands, extra fingers, fused fingers, extra limbs, disfigured body, cloth clipping, fused hair, water clipping, modern objects, plastic bottle, glasses, text, subtitles, watermark, logo, low resolution, blurry, noisy, overexposed, HDR look, heavy LUT, oversaturated, frame flicker, warped face, fisheye distortion, fast zoom, handheld shake
+
+## [5] 首帧图提示词（中文）
+清晨薄雾中的中国山涧溪流，逆光光柱斜穿雾气，一位身着素白交领长裙与广袖薄纱外衫的年轻女子侧身坐在溪水中，衣袖浮于水面，乌黑长发垂落肩后，水珠挂在发梢与下颌，背景是青苔石与朦胧竹林，柔和漫射光，浅景深，电影级真实摄影，真实皮肤纹理与湿润布料，低饱和青绿色调，柔和胶片颗粒，35mm，4K，无文字
+
+## [6] 首帧图提示词（英文）
+photorealistic film still, ancient China, dawn mist over a rocky mountain creek, volumetric sunbeams cutting through fog, a young woman in a plain white cross-collar hanfu with translucent gauze sleeves seated sideways in the water, sleeves floating on the surface, long black hair over her shoulders, water droplets on hair and jaw, mossy stones and blurred bamboo forest behind, soft diffused backlight, shallow depth of field, 35mm, natural skin texture, wet fabric, desaturated teal palette, soft film grain, 4K, no text
+
+## [7] 参数
+时长 5s | 画幅 16:9（横版电影感）或 9:16（短视频） | 风格 真人写实·古装电影 | 运镜 Slow Push In 慢推（强度最低） | 提示词权重调高、运镜强度调低
+
+## [8] 补救口令
+画面乱动：static camera, subtle movement only in water and fabric
+人脸崩坏：single subject, consistent face, natural facial proportions, reduce motion
+过于暴露：covered shoulders, layered hanfu, respectful cultural portrayal, no text
+雾气不足：heavy volumetric fog, god rays through bamboo, atmospheric haze
